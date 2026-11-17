@@ -1,0 +1,6 @@
+{
+  "name": "QuestKnit",
+  "description": "The Gamified Study & Craft RPG Companion for ADHD minds. Defeat procrastination bosses, earn yarn mana, track crochet stitches hands-free, and dress your amigurumi pet.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
